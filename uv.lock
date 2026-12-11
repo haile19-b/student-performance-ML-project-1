@@ -2904,7 +2904,7 @@ wheels = [
 ]
 
 [[package]]
-name = "student-final-exam-score-prediction"
+name = "student-performace-project"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
@@ -2919,6 +2919,7 @@ dependencies = [
 
 [package.dev-dependencies]
 dev = [
+    { name = "ipykernel" },
     { name = "pytest" },
     { name = "setuptools" },
     { name = "wheel" },
@@ -2936,6 +2937,7 @@ requires-dist = [
 
 [package.metadata.requires-dev]
 dev = [
+    { name = "ipykernel", specifier = ">=7.4.0" },
     { name = "pytest", specifier = ">=9.2.0" },
     { name = "setuptools", specifier = ">=84.2.1" },
     { name = "wheel", specifier = ">=0.48.0" },
