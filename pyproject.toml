@@ -15,6 +15,7 @@ dependencies = [
     "scikit-learn",
     "jupyter",
     "python-dotenv>=1.2.4",
+    "dill>=0.4.1",
 ]
 
 [build-system]
