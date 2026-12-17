@@ -1,0 +1,110 @@
+# Hyperparameter search grids for candidate regression models.
+# Parameter names match each estimator's constructor arguments directly;
+# when wrapped in a Scikit-learn Pipeline, the trainer prefixes them automatically.
+
+Decision Tree:
+  criterion:
+    - squared_error
+    - absolute_error
+    - poisson
+  max_depth:
+    - null
+    - 5
+    - 10
+  min_samples_split:
+    - 2
+    - 5
+    - 10
+  min_samples_leaf:
+    - 1
+    - 2
+    - 4
+
+Random Forest:
+  n_estimators:
+    - 100
+    - 200
+  max_depth:
+    - null
+    - 5
+    - 10
+  max_features:
+    - sqrt
+    - 1.0
+  min_samples_leaf:
+    - 1
+    - 2
+    - 4
+
+Gradient Boosting:
+  learning_rate:
+    - 0.01
+    - 0.05
+    - 0.1
+  n_estimators:
+    - 50
+    - 100
+    - 200
+  subsample:
+    - 0.8
+    - 1.0
+  max_depth:
+    - 3
+    - 5
+
+Linear Regression:
+  fit_intercept:
+    - true
+    - false
+  positive:
+    - false
+    - true
+
+XGBoost:
+  learning_rate:
+    - 0.01
+    - 0.05
+    - 0.1
+  n_estimators:
+    - 50
+    - 100
+    - 200
+  max_depth:
+    - 3
+    - 5
+    - 7
+  subsample:
+    - 0.8
+    - 1.0
+
+CatBoost:
+  depth:
+    - 4
+    - 6
+    - 8
+  learning_rate:
+    - 0.03
+    - 0.05
+    - 0.1
+  iterations:
+    - 100
+    - 200
+  l2_leaf_reg:
+    - 1
+    - 3
+    - 5
+
+AdaBoost:
+  learning_rate:
+    - 0.01
+    - 0.05
+    - 0.1
+    - 0.5
+  n_estimators:
+    - 50
+    - 100
+    - 200
+  loss:
+    - linear
+    - square
+    - exponential
