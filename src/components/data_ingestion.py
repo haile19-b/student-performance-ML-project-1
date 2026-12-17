@@ -5,7 +5,7 @@ from dataclasses import dataclass
 import pandas as pd
 from dotenv import load_dotenv
 
-from components.data_transformation import DataTransformation
+from src.components.data_transformation import DataTransformation
 load_dotenv()
 from sklearn.model_selection import train_test_split
 
